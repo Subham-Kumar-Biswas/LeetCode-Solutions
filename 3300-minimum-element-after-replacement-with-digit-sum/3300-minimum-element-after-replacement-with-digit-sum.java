@@ -1,5 +1,6 @@
 class Solution {
     public int minElement(int[] nums) {
+        int min = Integer.MAX_VALUE;
         for (int i = 0; i < nums.length; i++) {
             int digit = nums[i];
             int sum = 0;
@@ -9,14 +10,7 @@ class Solution {
                 digit /= 10;
             }
 
-            nums[i] = sum;
-        }
-
-        int min = nums[0];
-        for (int i = 1; i < nums.length; i++) {
-            if (min > nums[i]) {
-                min = nums[i];
-            }
+            if(sum < min) min = sum;
         }
 
         return min;
