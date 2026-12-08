@@ -3,6 +3,22 @@ class Solution {
         int odd = 0;
         int even = 0;
 
+        for (int i = 0; i < num.length(); i++) {
+            int d = num.charAt(i) - '0';
+            if (i % 2 == 0) {
+                even += d;
+            } else {
+                odd += d;
+            }
+        }
+
+        return odd == even;
+    }
+
+    /*public boolean isBalanced(String num) {
+        int odd = 0;
+        int even = 0;
+
         for (int i = 0; i < num.length(); i+=2) {
             int d = num.charAt(i) - '0';
             even += d;
@@ -14,5 +30,5 @@ class Solution {
         }
 
         return even == odd;
-    }
+    }*/
 }
