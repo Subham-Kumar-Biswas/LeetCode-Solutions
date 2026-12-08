@@ -1,5 +1,17 @@
 class Solution {
     public boolean isBalanced(String num) {
+        int diff = 0;
+
+        for (int i = 0; i < num.length(); i++) {
+            int d = num.charAt(i) - '0';
+
+            diff += (i % 2 == 0) ? d : -d;
+        }
+
+        return diff == 0;
+    }
+
+    /*public boolean isBalanced(String num) {
         int odd = 0;
         int even = 0;
 
@@ -13,7 +25,7 @@ class Solution {
         }
 
         return odd == even;
-    }
+    }*/
 
     /*public boolean isBalanced(String num) {
         int odd = 0;
