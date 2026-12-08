@@ -32,6 +32,7 @@
 | [3280-convert-date-to-binary](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Simulation
 |  |
 | ------- |
@@ -370,6 +371,7 @@
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Dynamic Programming
 |  |
 | ------- |
