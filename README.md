@@ -157,6 +157,7 @@
 | [3427-sum-of-variable-length-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3467-transform-array-by-parity](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -390,6 +391,7 @@
 | [0053-maximum-subarray](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0338-counting-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
