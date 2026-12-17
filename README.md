@@ -55,6 +55,7 @@
 | [2974-minimum-number-game](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3174-clear-digits) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Array
 |  |
 | ------- |
@@ -157,6 +158,7 @@
 | [3427-sum-of-variable-length-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3467-transform-array-by-parity](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
+| [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
@@ -339,6 +341,7 @@
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
+| [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -483,4 +486,12 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Segment Tree
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 <!---LeetCode Topics End-->
