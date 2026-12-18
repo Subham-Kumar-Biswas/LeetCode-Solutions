@@ -56,6 +56,7 @@
 | [3174-clear-digits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3174-clear-digits) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3498-reverse-degree-of-a-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
 |  |
 | ------- |
@@ -280,6 +281,7 @@
 | [3280-convert-date-to-binary](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3340-check-balanced-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Matrix
 |  |
 | ------- |
