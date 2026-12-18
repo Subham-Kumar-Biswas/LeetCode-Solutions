@@ -159,6 +159,7 @@
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3467-transform-array-by-parity](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
@@ -223,6 +224,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## String
 |  |
 | ------- |
@@ -396,6 +398,7 @@
 | [0053-maximum-subarray](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0338-counting-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Heap (Priority Queue)
 |  |
@@ -494,4 +497,8 @@
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
