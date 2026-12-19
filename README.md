@@ -65,6 +65,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0040-combination-sum-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0075-sort-colors) |
@@ -490,6 +491,7 @@
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0046-permutations) |
 ## Recursion
 |  |
 | ------- |
