@@ -10,6 +10,7 @@
 | [0202-happy-number](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0908-smallest-range-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
@@ -524,4 +525,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
