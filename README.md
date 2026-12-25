@@ -13,6 +13,7 @@
 | [0319-bulb-switcher](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0908-smallest-range-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -395,6 +396,7 @@
 | [0371-sum-of-two-integers](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0476-number-complement](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0832-flipping-an-image](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1009-complement-of-base-10-integer](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/1009-complement-of-base-10-integer) |
@@ -491,6 +493,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
 |  |
@@ -529,4 +532,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
