@@ -59,6 +59,7 @@
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -167,6 +168,7 @@
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -221,6 +223,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -383,6 +386,7 @@
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
