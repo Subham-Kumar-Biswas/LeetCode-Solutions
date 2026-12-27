@@ -36,6 +36,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3894-traffic-signal-color](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [3477-fruits-into-baskets-ii](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -296,6 +298,7 @@
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Subham-Kumar-Biswas/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
